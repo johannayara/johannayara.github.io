@@ -1,0 +1,81 @@
+:root {
+  --royal: #334EAC;
+  --moon: #F7F2EB;
+  --china: #7096D1;
+  --asian-pear: #F2F0DE;
+  --midnight: #081F5C;
+  --dawn: #D0E3FF;
+}
+
+body {
+  margin: 0;
+  font-family: "Helvetica Neue", sans-serif;
+  background-color: var(--moon);
+  color: var(--midnight);
+}
+
+.navbar {
+  background-color: var(--royal);
+  padding: 1rem 2rem;
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: white;
+  font-size: 1.2rem;
+}
+
+nav a {
+  color: var(--dawn);
+  margin-left: 1.5rem;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+nav a:hover {
+  color: white;
+}
+
+.content {
+  max-width: 850px;
+  margin: 3rem auto;
+  padding: 0 1.5rem;
+}
+
+h1, h2, h3 {
+  color: var(--royal);
+}
+
+.section-card {
+  background-color: var(--asian-pear);
+  padding: 1.5rem;
+  border-left: 5px solid var(--china);
+  margin-bottom: 2rem;
+  border-radius: 6px;
+}
+
+button {
+  background-color: var(--royal);
+  color: white;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 4px;
+}
+
+footer {
+  background-color: var(--midnight);
+  color: white;
+  text-align: center;
+  padding: 1.5rem;
+  margin-top: 4rem;
+}
+
+footer a {
+  color: var(--dawn);
+  text-decoration: none;
+}

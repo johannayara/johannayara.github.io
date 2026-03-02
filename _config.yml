@@ -1,0 +1,13 @@
+title: Johanna Jácome Noia Nuding
+description: MSc Cybersecurity student at EPFL & ETHZ
+email: johannayara@hotmail.ch
+baseurl: ""
+url: ""
+
+theme: minima
+markdown: kramdown
+
+header_pages:
+  - about.md
+  - projects.md
+  - teaching.md
